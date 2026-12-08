@@ -1,5 +1,9 @@
 ## CHANGELOG
 
+### [1.29.4] - December 8, 2026
+- Updated `pyproject.yml` to make `requests` a dependancy
+- Updated copyright notices in preparation for 2027
+
 ### [1.29.3] - October 23, 2026
 - Added support for `idempotent_salt` filter
 
@@ -667,6 +671,7 @@ Would result in the following:
 - Initial release
 
 
+[1.29.4]: https://github.com/cmason3/jinjafx/compare/v1.29.3...v1.29.4
 [1.29.3]: https://github.com/cmason3/jinjafx/compare/v1.29.2...v1.29.3
 [1.29.2]: https://github.com/cmason3/jinjafx/compare/v1.29.1...v1.29.2
 [1.29.1]: https://github.com/cmason3/jinjafx/compare/v1.29.0...v1.29.1
